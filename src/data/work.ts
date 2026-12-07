@@ -472,9 +472,17 @@ const standaloneWorkItems: WorkItem[] = [
 
     prefix: "gui",
 
-    numbers: [7, 6, 5, 4, 3, 2, 1],
+    numbers: [8, 7, 6, 5, 4, 3, 2, 1],
 
     metadata: {
+
+      8: {
+
+        title: "Character Selection Screen",
+
+        details: "480x640 • 3:4",
+
+      },
 
       7: {
 
